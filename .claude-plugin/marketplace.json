@@ -1,0 +1,15 @@
+{
+  "name": "ecc-seleto",
+  "owner": { "name": "DaianeCP" },
+  "metadata": { "description": "Marketplace pessoal com uma seleção do ECC (affaan-m/ECC)." },
+  "plugins": [
+    {
+      "name": "ecc-seleto",
+      "source": "./",
+      "description": "Seleção do ECC para marketing, redes sociais, vídeo, 3D, contratos e organização: 3 agentes, 4 comandos e 12 skills.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
