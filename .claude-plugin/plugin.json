@@ -1,7 +1,7 @@
 {
   "name": "ecc-seleto",
-  "version": "1.0.0",
-  "description": "Seleção do ECC para marketing, redes sociais, vídeo, 3D, contratos e organização: 3 agentes, 4 comandos e 12 skills.",
+  "version": "1.1.0",
+  "description": "Seleção do ECC para marketing, redes sociais, vídeo, 3D, contratos e organização: 3 agentes, 4 comandos e 13 skills, incluindo gestão de imóveis (locação e venda).",
   "author": { "name": "DaianeCP" },
   "homepage": "https://github.com/DaianeCP/ecc-seleto",
   "repository": "https://github.com/DaianeCP/ecc-seleto",
